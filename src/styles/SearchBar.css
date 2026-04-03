@@ -1,0 +1,24 @@
+/* Center whole section */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* Input styling */
+.search-input {
+  padding: 12px 20px;
+  width: 350px;
+  border-radius: 8px;
+  border: 2px solid #3b82f6;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+  color: black;
+}
+
+/* Focus effect */
+.search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}

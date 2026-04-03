@@ -1,0 +1,33 @@
+body {
+  background-color: black;
+}
+
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+#logo {
+  flex-grow: 2;
+  font-weight: bold;
+}
+
+/* ⚠️ IMPORTANT FIX HERE */
+#navbar h3,
+#navbar h2 {
+  color: white;
+  margin: 0 10px;
+  text-align: left;
+}
+
+/* Style links */
+#navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+#navbar h3 :hover {
+  text-decoration: underline;
+}
